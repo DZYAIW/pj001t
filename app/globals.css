@@ -1,0 +1,61 @@
+:root {
+  /* Playful Color Palette */
+  --color-primary: #FFB400; /* Sunny Yellow */
+  --color-secondary: #00D2FF; /* Sky Blue */
+  --color-accent: #FF5E78; /* Candy Red */
+  --color-success: #9BDE7E; /* Grass Green */
+  --color-background: #FDFCDC; /* Soft Cream */
+  --color-text: #2D3047; /* Dark Navy for text */
+  --color-white: #FFFFFF;
+
+  /* Typography */
+  --font-body: 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', sans-serif;
+  --font-heading: 'Fredoka One', 'Varela Round', cursive;
+
+  /* Spacing & Radius */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 9999px; /* Pill/Circle */
+  
+  --shadow-sm: 2px 2px 0px rgba(0,0,0,0.1);
+  --shadow-md: 4px 4px 0px rgba(0,0,0,0.15);
+  --shadow-lg: 6px 6px 0px rgba(0,0,0,0.2);
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-background);
+  color: var(--color-text);
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  margin: 0;
+  color: var(--color-text);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Scrollbar specifically for Chrome/Edge/Safari */
+::-webkit-scrollbar {
+  width: 12px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-background);
+}
+::-webkit-scrollbar-thumb {
+  background-color: var(--color-primary);
+  border-radius: var(--radius-full);
+  border: 3px solid var(--color-background);
+}

@@ -1,0 +1,86 @@
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: var(--color-white);
+    box-shadow: var(--shadow-sm);
+    padding: 1rem 0;
+    border-bottom: 4px solid var(--color-secondary);
+}
+
+.nav {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1rem;
+}
+
+.logo a {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    color: var(--color-primary);
+    text-shadow: 2px 2px var(--color-text);
+    text-decoration: none;
+    transition: transform 0.2s;
+    display: inline-block;
+}
+
+.logo a:hover {
+    transform: scale(1.1) rotate(-5deg);
+}
+
+.menu {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu a {
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: var(--color-text);
+    padding: 0.5rem 1rem;
+    border-radius: var(--radius-md);
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.menu a:hover {
+    background-color: var(--color-secondary);
+    color: var(--color-white);
+}
+
+.ctaButton {
+    display: inline-block;
+    text-decoration: none;
+    background-color: var(--color-accent);
+    color: var(--color-white);
+    border: none;
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    font-family: var(--font-heading);
+    border-radius: var(--radius-full);
+    cursor: pointer;
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.ctaButton:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.ctaButton:active {
+    transform: translateY(0);
+    box-shadow: var(--shadow-sm);
+}
+
+@media (max-width: 768px) {
+    .menu {
+        display: none;
+        /* Mobile menu implementation deferred for simplicity */
+    }
+}
